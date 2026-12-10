@@ -1,8 +1,8 @@
 # Pump.fun 6h Paper Sprint — Selective Momentum Rotation Bot
 
-[![make.fun competition](https://img.shields.io/badge/make.fun-u--bryanphan--pump--fun--6h--paper--sprint--free--entry--e919cc81-blue)](https://make.fun/c/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81)
-[![repo](https://img.shields.io/badge/github-heruruben--hub%2Fpump--fun--6h--paper--sprint--20261210-black)](https://github.com/heruruben-hub/pump-fun-6h-paper-sprint-20261210)
-[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+[![make.fun · u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81)
+[![rank](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/heruruben-hub/pump-fun-6h-paper-sprint-20261210/rank.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81)
+[![reward](https://make.fun/badge/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81/heruruben-hub/pump-fun-6h-paper-sprint-20261210/reward.svg)](https://make.fun/bounty/u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81)
 
 Entry for the make.fun competition
 `u-bryanphan-pump-fun-6h-paper-sprint-free-entry-e919cc81`
